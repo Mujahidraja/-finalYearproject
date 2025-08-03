@@ -13,7 +13,6 @@ const lectureRoutes = require("./src/routes/auth/lectureRoutes");
 const sessionRoutes = require("./src/routes/auth/sessionRoutes");
 const userRoutes = require("./src/routes/auth/userRoutes");
 const Signaling = require("./src/Signaling/Signaling");
-const reportRoutes = require("./src/routes/auth/reportRoutes");
 const { registerSocket } = require("./src/controllers/reportController");
 const responseRoutes = require("./src/routes/auth/responseRoutes");
 
